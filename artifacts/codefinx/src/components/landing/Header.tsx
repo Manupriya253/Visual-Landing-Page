@@ -38,7 +38,7 @@ export function Header() {
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <a href="#home" className="flex items-center gap-2">
-          <img src={logoUrl} alt="Codefinx Logo" className="h-8 md:h-12 object-contain" />
+          <img src={logoUrl} alt="Codefinx Logo" className="h-14 md:h-20 object-contain" />
         </a>
 
         {/* Desktop Nav */}

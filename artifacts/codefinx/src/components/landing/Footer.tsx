@@ -12,7 +12,7 @@ export function Footer() {
           
           {/* Column 1: Company Info */}
           <div className="lg:col-span-5 flex flex-col items-start">
-            <img src={logoUrl} alt="Codefinx Logo" className="h-14 object-contain mb-6" />
+            <img src={logoUrl} alt="Codefinx Logo" className="h-24 md:h-28 object-contain mb-6 -ml-2" />
             <p className="text-muted-foreground mb-8 max-w-sm">
               Turning visionary concepts into robust, future-ready software. Your trusted partner for enterprise digital transformation.
             </p>

@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import { Linkedin, Mail } from "lucide-react";
 
 import imranImg from "../../assets/images/team-imran.png";
 import hasiniImg from "../../assets/images/team-hasini.png";
@@ -85,26 +84,9 @@ export function TeamMembers() {
                 <h3 className="text-xl font-bold text-foreground mb-1 group-hover:text-primary transition-colors">
                   {member.name}
                 </h3>
-                <p className="text-xs font-medium text-accent tracking-widest uppercase mb-5">
+                <p className="text-xs font-medium text-accent tracking-widest uppercase">
                   {member.role}
                 </p>
-
-                <div className="flex justify-center gap-3">
-                  <a
-                    href="#"
-                    aria-label={`${member.name} on LinkedIn`}
-                    className="w-9 h-9 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:shadow-[0_0_15px_rgba(0,255,255,0.4)] transition-all duration-300"
-                  >
-                    <Linkedin className="w-4 h-4" />
-                  </a>
-                  <a
-                    href="#"
-                    aria-label={`Email ${member.name}`}
-                    className="w-9 h-9 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:shadow-[0_0_15px_rgba(0,255,255,0.4)] transition-all duration-300"
-                  >
-                    <Mail className="w-4 h-4" />
-                  </a>
-                </div>
               </div>
             </motion.div>
           ))}

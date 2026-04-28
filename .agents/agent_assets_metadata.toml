@@ -66,3 +66,27 @@ id = "m-rSmWBUkgbirCchifrPz"
 uri = "file://artifacts/codefinx/src/assets/images/team3.png"
 type = "image"
 title = "generated_image"
+
+[[generated]]
+id = "2-GYqR0SpSE1PBc_aLbex"
+uri = "file://artifacts/codefinx/src/assets/images/team-imran.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "6Qnv51hRqIavTbdfzB1lE"
+uri = "file://artifacts/codefinx/src/assets/images/team-hasini.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "tEw56aYSVBZtQ2m2Wd7V1"
+uri = "file://artifacts/codefinx/src/assets/images/team-vimukthi.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "P5o4Comy8K53copkOeUu5"
+uri = "file://artifacts/codefinx/src/assets/images/team-shehani.png"
+type = "image"
+title = "generated_image"

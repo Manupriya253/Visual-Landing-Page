@@ -6,6 +6,7 @@ import { Services } from "@/components/landing/Services";
 import { TechStack } from "@/components/landing/TechStack";
 import { Portfolio } from "@/components/landing/Portfolio";
 import { Team } from "@/components/landing/Team";
+import { TeamMembers } from "@/components/landing/TeamMembers";
 import { Newsletter } from "@/components/landing/Newsletter";
 import { Footer } from "@/components/landing/Footer";
 
@@ -21,6 +22,7 @@ export default function Home() {
         <TechStack />
         <Portfolio />
         <Team />
+        <TeamMembers />
         <Newsletter />
       </main>
       <Footer />

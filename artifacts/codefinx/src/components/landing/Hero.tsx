@@ -58,12 +58,14 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.6, ease: "easeOut" }}
           className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto"
         >
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground h-14 px-8 rounded-full text-base shadow-[0_0_20px_rgba(248,196,71,0.4)] hover:shadow-[0_0_30px_rgba(248,196,71,0.6)] transition-all duration-300 group">
-            Get Started
-            <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+          <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground h-14 px-8 rounded-full text-base shadow-[0_0_20px_rgba(248,196,71,0.4)] hover:shadow-[0_0_30px_rgba(248,196,71,0.6)] transition-all duration-300 group">
+            <a href="#contact">
+              Get Started
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            </a>
           </Button>
-          <Button size="lg" variant="outline" className="h-14 px-8 rounded-full text-base border-border hover:bg-white/5 hover:text-white transition-all glass-panel">
-            View Services
+          <Button asChild size="lg" variant="outline" className="h-14 px-8 rounded-full text-base border-border hover:bg-white/5 hover:text-white transition-all glass-panel">
+            <a href="#services">View Services</a>
           </Button>
         </motion.div>
       </div>

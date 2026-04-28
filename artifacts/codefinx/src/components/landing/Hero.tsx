@@ -35,16 +35,19 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-          className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6 max-w-4xl"
+          className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-6 max-w-4xl text-transparent bg-clip-text bg-gradient-to-b from-[#FFF8E7] via-[#F0E2C4] to-[#D9C7A1] drop-shadow-[0_2px_20px_rgba(248,196,71,0.15)]"
         >
-          Codefinx – Where Ideas Reignite into <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent neon-text-glow">Digital Reality</span>
+          Codefinx – Where Ideas Reignite into{" "}
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-[#F5C45A] to-accent neon-text-glow">
+            Digital Reality
+          </span>
         </motion.h1>
 
         <motion.p
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
-          className="text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl leading-relaxed"
+          className="text-lg md:text-xl text-[#D6CFBE]/85 mb-10 max-w-2xl leading-relaxed"
         >
           Innovative solutions built from the ground up to power your digital transformation. We blend cutting-edge tech with trusted enterprise partnership.
         </motion.p>

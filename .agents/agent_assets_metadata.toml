@@ -1,0 +1,68 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "SmvKHGxXpU7iL1oRb0fIr"
+uri = "file://artifacts/codefinx/src/assets/images/hero-bg.png"
+type = "image"
+title = "Futuristic dark tech background"
+
+[[generated]]
+id = "Fz2jE4-MlmbuVUSpwJr4m"
+uri = "file://artifacts/codefinx/src/assets/images/about-ill.png"
+type = "image"
+title = "Digital transformation illustration"
+
+[[generated]]
+id = "UolQsukb2euzTu2CA7uDR"
+uri = "file://artifacts/codefinx/src/assets/images/app1.png"
+type = "image"
+title = "Modern mobile app mockup"
+
+[[generated]]
+id = "X9xrBk1fTXMY6RRTJxsQG"
+uri = "file://artifacts/codefinx/src/assets/images/app2.png"
+type = "image"
+title = "Fintech mobile app mockup"
+
+[[generated]]
+id = "CDsrzaYP4O9NqzazQqJEr"
+uri = "file://artifacts/codefinx/src/assets/images/iot1.png"
+type = "image"
+title = "IoT dashboard interface"
+
+[[generated]]
+id = "iPs2yK7ZH7aovWTiL7S7g"
+uri = "file://artifacts/codefinx/src/assets/images/iot2.png"
+type = "image"
+title = "Industrial IoT system"
+
+[[generated]]
+id = "mFoeySZ4NfL8dj1oIKuBv"
+uri = "file://artifacts/codefinx/src/assets/images/web1.png"
+type = "image"
+title = "SaaS web application"
+
+[[generated]]
+id = "7OysQv5vn3K3TmSO74FGa"
+uri = "file://artifacts/codefinx/src/assets/images/web2.png"
+type = "image"
+title = "Analytics web platform"
+
+[[generated]]
+id = "Y1gYjTaaSTldpIZdJMkSK"
+uri = "file://artifacts/codefinx/src/assets/images/team1.png"
+type = "image"
+title = "CEO professional headshot"
+
+[[generated]]
+id = "pQA_VJY_nmY3rTWzLCM83"
+uri = "file://artifacts/codefinx/src/assets/images/team2.png"
+type = "image"
+title = "CTO professional headshot"
+
+[[generated]]
+id = "m-rSmWBUkgbirCchifrPz"
+uri = "file://artifacts/codefinx/src/assets/images/team3.png"
+type = "image"
+title = "generated_image"

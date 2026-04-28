@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Codefinx"
+version = "1.0.0"
+id = "artifacts/codefinx"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24181
+
+[services.development]
+run = "pnpm --filter @workspace/codefinx run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/codefinx", "run", "build" ]
+publicDir = "artifacts/codefinx/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24181"
+BASE_PATH = "/"

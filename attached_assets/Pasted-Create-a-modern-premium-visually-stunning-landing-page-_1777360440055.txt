@@ -1,0 +1,212 @@
+Create a modern, premium, visually stunning landing page for an IT company named "Codefinx".
+
+Design style:
+- Dark + gradient futuristic theme (black, deep blue, neon accents)
+- Glassmorphism + soft shadows + smooth animations
+- Clean typography (modern sans-serif like Inter / Poppins)
+- Fully responsive (mobile + desktop)
+- Smooth scrolling + subtle hover effects
+
+-----------------------------------
+HEADER SECTION
+-----------------------------------
+Logo on left.
+Menu on right:
+Home | About | Services | Portfolio | Team | Tech & Learning | Contact
+
+Add a highlighted CTA button on right:
+"Get Started"
+
+Sticky header with blur effect on scroll.
+
+-----------------------------------
+HERO SECTION
+-----------------------------------
+Full screen hero with modern abstract tech background (AI, cloud, code visuals)
+
+Main Heading:
+"Codefinx – Where Ideas Reignite into Digital Reality"
+
+Subheading:
+"Innovative solutions built from the ground up to power your digital transformation."
+
+Add CTA buttons:
+- Get Started
+- View Services
+
+Add animated floating elements or subtle motion graphics.
+
+-----------------------------------
+FEATURE HIGHLIGHTS SECTION
+-----------------------------------
+Display 5 cards in grid:
+
+- Vision-Driven Development
+- Purpose-Built Solutions
+- Legacy System Revamp
+- Agile & Scalable Tech
+- Future Forward Thinking
+
+Each card:
+Icon + title + short description + hover animation
+
+-----------------------------------
+ABOUT SECTION
+-----------------------------------
+Heading:
+"Transforming Ideas into Scalable Digital Solutions"
+
+Paragraph:
+"At CodeFinx, we turn visionary concepts into robust, future-ready software..."
+
+Add 3 key points:
+- Custom-built applications tailored to your business vision
+- Scalable modern applications from idea to execution
+- Collaborative partnership focused on innovation and transparency
+
+Add image/illustration on side.
+
+-----------------------------------
+SERVICES SECTION
+-----------------------------------
+Grid layout (cards with icons + hover effects)
+
+Services:
+- Custom Software
+- Cloud Transformation
+- UI/UX Design
+- System Integration
+- Automation Solutions
+- Tech Strategy
+- Business Consulting
+- Mobility
+- Quality Assurance (QA)
+
+Each card:
+Title + short description + icon + hover animation
+
+-----------------------------------
+TECH STACK SECTION
+-----------------------------------
+Display tech logos in modern grid with hover glow:
+
+Microsoft Dynamics 365
+Azure
+Azure DevOps
+React
+Angular
+Vue.js
+Node.js
+Spring
+.NET
+PHP
+MySQL
+MongoDB
+Postman
+Java
+JavaScript
+Python
+Git
+VS Code
+GitHub
+Selenium
+TestNG
+Flutter
+Firebase
+Kotlin
+
+Make it visually engaging with animations.
+
+-----------------------------------
+PORTFOLIO SECTION
+-----------------------------------
+Tabs or filter:
+Apps | IoT | Web
+
+Each project card:
+- Project Image
+- Project Name
+- Small description
+- Link icon (click opens project details page/modal)
+
+Project detail view:
+- Images carousel
+- Description
+- Technologies used
+- Project info
+
+-----------------------------------
+TEAM SECTION
+-----------------------------------
+Display top leadership (round images):
+
+- CEO & Founder
+- Co-Founder / CFO
+- CTO
+
+Each card:
+- Image (circle)
+- Name
+- Position
+- Short quote or message
+
+Add hover animation.
+
+-----------------------------------
+NEWSLETTER SECTION
+-----------------------------------
+Heading:
+"Subscribe to our newsletter"
+
+Input field + Subscribe button
+
+-----------------------------------
+FOOTER SECTION
+-----------------------------------
+Company Info:
+Codefinx (Pvt) Ltd  
+No. 512/1/1, Mihira Mawatha  
+Pannipitiya, Colombo  
+Sri Lanka  
+
+Phone: +94 74 354 912  
+Email: codefinx@gmail.com  
+
+Social icons:
+LinkedIn | Facebook | Instagram
+
+Useful Links:
+Home  
+Our Services  
+Web Design  
+Web Development  
+Product Management  
+Marketing  
+Graphic Design  
+
+Legal:
+About us  
+Services  
+Terms of service  
+Privacy policy  
+
+Bottom:
+© Copyright Codefinx All Rights Reserved
+
+-----------------------------------
+EXTRA FEATURES
+-----------------------------------
+- Smooth scroll animations (AOS or Framer Motion)
+- Loading animation
+- Hover micro-interactions
+- Modern icon set (Lucide / Heroicons)
+- Fast performance optimized
+
+-----------------------------------
+GOAL
+-----------------------------------
+The design should feel:
+- Premium
+- Trustworthy
+- Innovative
+- Startup + Enterprise hybrid look

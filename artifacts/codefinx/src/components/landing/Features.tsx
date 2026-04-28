@@ -60,7 +60,7 @@ export function Features() {
             const Icon = feature.icon;
             return (
               <motion.div key={index} variants={item}>
-                <Card className="glass-panel border-card-border hover:border-primary/50 transition-all duration-300 h-full group hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(0,255,255,0.1)]">
+                <Card className="glass-panel border-card-border hover:border-primary/50 transition-all duration-300 h-full group hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(248,196,71,0.1)]">
                   <CardContent className="p-6 flex flex-col items-center text-center">
                     <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 group-hover:scale-110 transition-all duration-300">
                       <Icon className="w-6 h-6 text-primary" />

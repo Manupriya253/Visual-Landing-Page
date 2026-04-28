@@ -107,7 +107,7 @@ export function Portfolio() {
               onClick={() => setFilter(cat)}
               className={`px-6 py-2 rounded-full text-sm font-medium transition-all duration-300 ${
                 filter === cat 
-                  ? "bg-primary text-primary-foreground shadow-[0_0_15px_rgba(0,255,255,0.4)]" 
+                  ? "bg-primary text-primary-foreground shadow-[0_0_15px_rgba(248,196,71,0.4)]" 
                   : "bg-secondary text-muted-foreground hover:text-foreground hover:bg-secondary/80"
               }`}
             >
@@ -164,7 +164,7 @@ export function Portfolio() {
                           <div className="text-sm font-semibold text-primary mb-1 uppercase tracking-wider">{project.category}</div>
                           <h2 className="text-3xl font-bold">{project.title}</h2>
                         </div>
-                        <Button className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_15px_rgba(0,255,255,0.3)]">
+                        <Button className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_15px_rgba(248,196,71,0.3)]">
                           View Live
                         </Button>
                       </div>

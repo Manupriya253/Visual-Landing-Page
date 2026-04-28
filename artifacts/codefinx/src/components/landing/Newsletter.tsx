@@ -43,7 +43,7 @@ export function Newsletter() {
                 required
                 className="h-14 bg-background/50 border-border focus-visible:ring-primary focus-visible:border-primary text-base rounded-full px-6"
               />
-              <Button type="submit" className="h-14 rounded-full px-8 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold shadow-[0_0_15px_rgba(0,255,255,0.3)] hover:shadow-[0_0_25px_rgba(0,255,255,0.5)] transition-all">
+              <Button type="submit" className="h-14 rounded-full px-8 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold shadow-[0_0_15px_rgba(248,196,71,0.3)] hover:shadow-[0_0_25px_rgba(248,196,71,0.5)] transition-all">
                 Subscribe
                 <Send className="ml-2 w-4 h-4" />
               </Button>

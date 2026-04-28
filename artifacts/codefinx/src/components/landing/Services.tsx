@@ -77,7 +77,7 @@ export function Services() {
                 <Card className="glass-panel border-card-border hover:border-primary/50 transition-all duration-500 h-full group overflow-hidden relative">
                   <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                   <CardContent className="p-8 relative z-10">
-                    <div className="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500 shadow-lg group-hover:shadow-[0_0_20px_rgba(0,255,255,0.3)]">
+                    <div className="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500 shadow-lg group-hover:shadow-[0_0_20px_rgba(248,196,71,0.3)]">
                       <Icon className="w-7 h-7 text-primary" />
                     </div>
                     <h3 className="font-bold text-xl mb-3 text-foreground group-hover:text-primary transition-colors">

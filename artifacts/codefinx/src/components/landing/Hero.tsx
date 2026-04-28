@@ -55,7 +55,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.6, ease: "easeOut" }}
           className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto"
         >
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground h-14 px-8 rounded-full text-base shadow-[0_0_20px_rgba(0,255,255,0.4)] hover:shadow-[0_0_30px_rgba(0,255,255,0.6)] transition-all duration-300 group">
+          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground h-14 px-8 rounded-full text-base shadow-[0_0_20px_rgba(248,196,71,0.4)] hover:shadow-[0_0_30px_rgba(248,196,71,0.6)] transition-all duration-300 group">
             Get Started
             <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
           </Button>

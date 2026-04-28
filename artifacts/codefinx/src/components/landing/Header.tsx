@@ -55,7 +55,7 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <Button className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_15px_rgba(0,255,255,0.3)] hover:shadow-[0_0_25px_rgba(0,255,255,0.5)] transition-all duration-300 rounded-full px-6">
+          <Button className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_15px_rgba(248,196,71,0.3)] hover:shadow-[0_0_25px_rgba(248,196,71,0.5)] transition-all duration-300 rounded-full px-6">
             Get Started
           </Button>
         </nav>

@@ -71,7 +71,7 @@ export function Footer() {
                   <a 
                     key={index} 
                     href={social.href}
-                    className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:shadow-[0_0_15px_rgba(0,255,255,0.4)] transition-all duration-300"
+                    className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:shadow-[0_0_15px_rgba(248,196,71,0.4)] transition-all duration-300"
                   >
                     <Icon className="w-5 h-5" />
                   </a>

@@ -23,7 +23,7 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-3 text-muted-foreground">
                 <Phone className="w-5 h-5 text-primary shrink-0" />
-                <span>+94 74 354 912</span>
+                <a href="tel:+94743549122" className="hover:text-primary transition-colors">+94 74 354 9122</a>
               </div>
               <div className="flex items-center gap-3 text-muted-foreground">
                 <Mail className="w-5 h-5 text-primary shrink-0" />
@@ -62,15 +62,18 @@ export function Footer() {
             <h3 className="text-white font-bold text-lg mb-4 tracking-wide">Follow Us</h3>
             <div className="flex gap-4">
               {[
-                { icon: Linkedin, href: "#" },
-                { icon: Facebook, href: "#" },
-                { icon: Instagram, href: "#" }
+                { icon: Linkedin, href: "https://www.linkedin.com/company/codefinx-software/", label: "LinkedIn" },
+                { icon: Facebook, href: "https://web.facebook.com/profile.php?id=61580401416268", label: "Facebook" },
+                { icon: Instagram, href: "https://www.instagram.com/codefinx/", label: "Instagram" }
               ].map((social, index) => {
                 const Icon = social.icon;
                 return (
-                  <a 
-                    key={index} 
+                  <a
+                    key={index}
                     href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={social.label}
                     className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:shadow-[0_0_15px_rgba(248,196,71,0.4)] transition-all duration-300"
                   >
                     <Icon className="w-5 h-5" />

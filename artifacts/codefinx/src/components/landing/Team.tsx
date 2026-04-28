@@ -52,7 +52,7 @@ export function Team() {
           </motion.p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-8 max-w-6xl mx-auto">
           {team.map((member, index) => (
             <motion.div
               key={index}
@@ -62,28 +62,28 @@ export function Team() {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               className="flex flex-col items-center text-center group"
             >
-              <div className="relative w-48 h-48 mb-8">
+              <div className="relative w-40 h-40 mb-6">
                 {/* Glowing ring behind image */}
                 <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-primary to-accent opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500" />
-                
+
                 {/* Avatar wrapper */}
-                <div className="absolute inset-0 rounded-full p-1 bg-gradient-to-b from-border to-transparent group-hover:from-primary group-hover:to-accent transition-colors duration-500 z-10">
+                <div className="absolute inset-0 rounded-full p-[2px] bg-gradient-to-b from-border to-transparent group-hover:from-primary group-hover:to-accent transition-colors duration-500 z-10">
                   <div className="w-full h-full rounded-full overflow-hidden bg-background">
-                    <img 
-                      src={member.image} 
+                    <img
+                      src={member.image}
                       alt={member.name}
                       className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 filter grayscale-[20%] group-hover:grayscale-0"
                     />
                   </div>
                 </div>
               </div>
-              
+
               <h3 className="text-2xl font-bold text-foreground mb-1 group-hover:text-primary transition-colors">{member.name}</h3>
-              <p className="text-sm font-medium text-accent tracking-widest uppercase mb-6">{member.position}</p>
-              
-              <div className="relative">
-                <Quote className="w-8 h-8 text-primary/20 absolute -top-4 -left-4 -z-10" />
-                <p className="text-muted-foreground italic leading-relaxed">"{member.quote}"</p>
+              <p className="text-sm font-medium text-accent tracking-widest uppercase mb-5">{member.position}</p>
+
+              <div className="flex flex-col items-center max-w-xs">
+                <Quote className="w-6 h-6 text-primary/30 mb-2" />
+                <p className="text-muted-foreground italic leading-relaxed">{member.quote}</p>
               </div>
             </motion.div>
           ))}

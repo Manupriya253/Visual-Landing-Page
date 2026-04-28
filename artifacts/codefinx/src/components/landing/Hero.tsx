@@ -35,10 +35,10 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-          className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-6 max-w-4xl text-transparent bg-clip-text bg-gradient-to-b from-[#FFF8E7] via-[#F0E2C4] to-[#D9C7A1] drop-shadow-[0_2px_20px_rgba(248,196,71,0.15)]"
+          className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-6 max-w-4xl text-transparent bg-clip-text bg-gradient-to-b from-white via-[#EDEDF2] to-[#B8B6BD] drop-shadow-[0_2px_24px_rgba(0,0,0,0.4)]"
         >
           Codefinx – Where Ideas Reignite into{" "}
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-[#F5C45A] to-accent neon-text-glow">
+          <span className="text-transparent bg-clip-text bg-gradient-to-br from-[#F8E5A8] via-[#E5B649] to-[#A8782A] drop-shadow-[0_0_18px_rgba(248,196,71,0.35)]">
             Digital Reality
           </span>
         </motion.h1>

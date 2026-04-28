@@ -53,13 +53,13 @@ title = "Analytics web platform"
 id = "Y1gYjTaaSTldpIZdJMkSK"
 uri = "file://artifacts/codefinx/src/assets/images/team1.png"
 type = "image"
-title = "CEO professional headshot"
+title = "generated_image"
 
 [[generated]]
 id = "pQA_VJY_nmY3rTWzLCM83"
 uri = "file://artifacts/codefinx/src/assets/images/team2.png"
 type = "image"
-title = "CTO professional headshot"
+title = "generated_image"
 
 [[generated]]
 id = "m-rSmWBUkgbirCchifrPz"

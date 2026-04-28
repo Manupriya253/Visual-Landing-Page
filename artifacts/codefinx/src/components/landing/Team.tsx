@@ -8,19 +8,19 @@ import team3 from "../../assets/images/team3.png";
 const team = [
   {
     name: "Arun Weerasinghe",
-    position: "CEO & Founder",
+    position: "CEO – Chief Executive Officer",
     image: team1,
     quote: "We don't just write code; we architect the digital future for forward-thinking enterprises.",
   },
   {
-    name: "Nimali Perera",
-    position: "CTO",
+    name: "Nuwan Bandara",
+    position: "CTO – Chief Technology Officer",
     image: team2,
     quote: "True innovation happens when elegant architecture meets relentless execution.",
   },
   {
     name: "Kasun Silva",
-    position: "Co-Founder / CFO",
+    position: "CFO – Chief Financial Officer",
     image: team3,
     quote: "Sustainable growth is powered by robust technology and transparent partnerships.",
   }
